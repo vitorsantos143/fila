@@ -1,8 +1,0 @@
-C:\Users\lab3132\source\repos\Fila\bin\Debug\Fila.exe.config
-C:\Users\lab3132\source\repos\Fila\bin\Debug\Fila.exe
-C:\Users\lab3132\source\repos\Fila\bin\Debug\Fila.pdb
-C:\Users\lab3132\source\repos\Fila\obj\Debug\Fila.csproj.AssemblyReference.cache
-C:\Users\lab3132\source\repos\Fila\obj\Debug\Fila.csproj.CoreCompileInputs.cache
-C:\Users\lab3132\source\repos\Fila\obj\Debug\Fila.exe
-C:\Users\lab3132\source\repos\Fila\obj\Debug\Fila.pdb
-C:\Users\lab3132\source\repos\Fila\obj\Debug\Fila.exe.config
