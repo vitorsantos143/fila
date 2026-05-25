@@ -1,0 +1,14 @@
+C:\Users\pc\fila\FilaProjeto\bin\Debug\net8.0\FilaProjeto.exe
+C:\Users\pc\fila\FilaProjeto\bin\Debug\net8.0\FilaProjeto.deps.json
+C:\Users\pc\fila\FilaProjeto\bin\Debug\net8.0\FilaProjeto.runtimeconfig.json
+C:\Users\pc\fila\FilaProjeto\bin\Debug\net8.0\FilaProjeto.dll
+C:\Users\pc\fila\FilaProjeto\bin\Debug\net8.0\FilaProjeto.pdb
+C:\Users\pc\fila\FilaProjeto\obj\Debug\net8.0\FilaProjeto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\fila\FilaProjeto\obj\Debug\net8.0\FilaProjeto.AssemblyInfoInputs.cache
+C:\Users\pc\fila\FilaProjeto\obj\Debug\net8.0\FilaProjeto.AssemblyInfo.cs
+C:\Users\pc\fila\FilaProjeto\obj\Debug\net8.0\FilaProjeto.csproj.CoreCompileInputs.cache
+C:\Users\pc\fila\FilaProjeto\obj\Debug\net8.0\FilaProjeto.dll
+C:\Users\pc\fila\FilaProjeto\obj\Debug\net8.0\refint\FilaProjeto.dll
+C:\Users\pc\fila\FilaProjeto\obj\Debug\net8.0\FilaProjeto.pdb
+C:\Users\pc\fila\FilaProjeto\obj\Debug\net8.0\FilaProjeto.genruntimeconfig.cache
+C:\Users\pc\fila\FilaProjeto\obj\Debug\net8.0\ref\FilaProjeto.dll
